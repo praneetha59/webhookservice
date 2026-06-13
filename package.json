@@ -1,0 +1,33 @@
+{
+  "name": "webhook-delivery-platform",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "test:pact": "ts-node tests/contract.test.ts",
+    "test:load": "node tests/load.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fastify/rate-limit": "^11.0.0",
+    "dotenv": "^17.4.2",
+    "fastify": "^5.8.5",
+    "fastify-plugin": "^6.0.0",
+    "opossum": "^9.0.0",
+    "pg": "^8.21.0"
+  },
+  "devDependencies": {
+    "@pact-foundation/pact": "^16.5.0",
+    "@types/node": "^25.9.3",
+    "@types/opossum": "^8.1.9",
+    "@types/pg": "^8.20.0",
+    "autocannon": "^8.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
